@@ -6,7 +6,7 @@
 
 #include "aq.h"
 
-#include "aux.h"
+#include "auxiliary.h"
 
 /** 
  * Concurrent program that sends and receives a few integer messages 
